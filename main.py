@@ -1,8 +1,14 @@
-def sayHello(name="world"):
+def sayHello(name):
     print(f"hello, {name}")
+def checkName(name):
+    if not name:
+        return "world"
+    return name
 
 def main():
-    sayHello(input("Name: "))
+    name = input("Name: ")
+    name = checkName(name)
+    sayHello(name)
 
 if __name__ == "__main__":
     main()
